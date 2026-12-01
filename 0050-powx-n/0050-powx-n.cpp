@@ -3,10 +3,10 @@ public:
     double myPow(double x, int n) {
         long long N = n;
         
-        // Compute with the original, exact x first
+       
         double result = fastPow(x, abs(N));
         
-        // Invert only once at the very end if n was negative
+        
         return (N < 0) ? (1.0 / result) : result;
     }
 
